@@ -14,5 +14,13 @@
   ],
   "author": "Ritesh Malviya",
   "license": "MIT",
-  "description": "A super lightweight utility to find differences between two JSON objects."
+  "description": "A super lightweight utility to find differences between two JSON objects.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/riteshsmalviya/json-diff-mini.git"
+  },
+  "bugs": {
+    "url": "https://github.com/riteshsmalviya/json-diff-mini/issues"
+  },
+  "homepage": "https://github.com/riteshsmalviya/json-diff-mini#readme"
 }
